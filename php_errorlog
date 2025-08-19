@@ -1,0 +1,5 @@
+[31-Jul-2025 10:57:59 UTC] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home/customer/www/rsoa151.planetearth.school/public_html/Iq.test/result.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/customer/www/rsoa151.planetearth.school/public_html/Iq.test/result.php on line 4
+ 
